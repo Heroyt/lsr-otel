@@ -6,7 +6,7 @@
 
 - PHP `>=8.4` and Nette DI `^3.2`.
 - OpenTelemetry API `^1.10`, SDK `^1.15` and OTLP exporter `^1.4`.
-- Guzzle `^7.9` for the bundled HTTP transport stack.
+- Guzzle `^7.9 || ^8.0` for the bundled HTTP transport stack. Guzzle 8 admission is new in **0.1.8**; Guzzle 8 also moves `guzzlehttp/psr7` to `^3` and `guzzlehttp/promises` to `^3`.
 - No PHP extensions are mandatory in this package's manifest. `ext-opentelemetry` is suggested for hook-based automatic instrumentation; the explicit LSR lifecycle bridges do not require it.
 - Install the optional LSR packages for the integrations you use. Console instrumentation additionally needs Symfony Console and Symfony EventDispatcher. PSR-3 auto-instrumentation, declarative SDK configuration and gRPC transport are separate suggested packages listed in [composer.json](composer.json).
 - Configure exporters and reachable telemetry backends in the consuming environment; this library does not deploy a collector or storage backend.
